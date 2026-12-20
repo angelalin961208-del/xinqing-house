@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f7f5ef">
+  <meta name="description" content="心晴小屋：讓每一份情緒，都有被理解的空間。">
+  <title>心晴小屋｜讓每一份情緒，都有被理解的空間</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳至主要內容</a>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="心晴小屋首頁">
+      <span class="brand-mark" aria-hidden="true">⌂</span>
+      <span><strong>心晴小屋</strong><small>A Little Space for Your Heart</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="開啟導覽選單" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主要導覽">
+      <a href="#home" data-page="home">首頁</a>
+      <a href="#journal" data-page="journal">情緒日記</a>
+      <a href="#discovery" data-page="discovery">情緒探索</a>
+      <a href="#listening" data-page="listening">AI 傾聽室</a>
+      <a href="#selfcare" data-page="selfcare">心靈補給站</a>
+      <a href="#counseling" data-page="counseling">專業諮商</a>
+      <a href="#resources" data-page="resources">心理資源</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- HOME -->
+    <section class="page active" id="home" aria-labelledby="homeTitle">
+      <div class="hero">
+        <div class="hero-copy">
+          <span class="eyebrow">A LITTLE SPACE FOR YOUR HEART</span>
+          <h1 id="homeTitle">今天的你，<br><em>還好嗎？</em></h1>
+          <p class="hero-lead">無論今天發生了什麼，這裡都有一個空間，讓你慢慢整理自己的心情。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#listening">我想說說心裡的話 <span>→</span></a>
+            <a class="btn btn-quiet" href="#discovery">探索現在的情緒</a>
+          </div>
+          <p class="tiny-note">不用急著變好，先給自己一點時間。</p>
+        </div>
+        <div class="hero-art" aria-label="小屋與植物插畫" role="img">
+          <div class="sun"></div><div class="cloud cloud-one"></div><div class="cloud cloud-two"></div>
+          <div class="hill hill-back"></div><div class="hill hill-front"></div>
+          <div class="little-house"><div class="roof"></div><div class="house-body"><div class="window"></div><div class="door"></div></div></div>
+          <div class="plant plant-left">♧</div><div class="plant plant-right">♧</div>
+          <span class="art-caption">在這裡，安心停靠。</span>
+        </div>
+      </div>
+
+      <div class="quote-card">
+        <span class="quote-icon">✿</span>
+        <div><small>今日心情小語</small><p id="dailyQuote">慢慢來也沒關係，你正在用自己的步調前進。</p></div>
+        <span class="quote-sparkle">✧</span>
+      </div>
+
+      <section class="section-block">
+        <div class="section-heading"><div><span class="eyebrow">FIND YOUR WAY</span><h2>今天，你需要什麼？</h2></div><p>依照當下的感受，選擇適合自己的陪伴方式。</p></div>
+        <div class="choice-grid">
+          <a class="choice-card choice-green" href="#listening"><span class="choice-icon">♡</span><h3>我想被傾聽</h3><p>不急著找答案，先把心裡的話說出來。</p><span class="card-link">前往傾聽室 →</span></a>
+          <a class="choice-card choice-pink" href="#discovery"><span class="choice-icon">☁</span><h3>我想認識情緒</h3><p>試著理解感受，找到照顧自己的方式。</p><span class="card-link">開始探索 →</span></a>
+          <a class="choice-card choice-apricot" href="#counseling"><span class="choice-icon">✿</span><h3>我想尋求協助</h3><p>認識心理諮商，了解可以運用的資源。</p><span class="card-link">了解更多 →</span></a>
+        </div>
+      </section>
+
+      <section class="intro-strip">
+        <div><span class="eyebrow">OUR BELIEF</span><h2>每一種情緒，<br>都值得被好好對待。</h2><p>心晴小屋提供情緒整理工具、日常自我照顧資訊，以及專業求助資源。你可以依照自己的步調使用，不必一次完成所有事情。</p></div>
+        <div class="intro-points"><p><span>01</span> 低門檻的情緒支持</p><p><span>02</span> 認識自己、練習照顧自己</p><p><span>03</span> 需要時，找到專業協助</p></div>
+      </section>
+    </section>
+
+    <!-- JOURNAL -->
+    <section class="page" id="journal" aria-labelledby="journalTitle">
+      <div class="page-heading"><span class="eyebrow">YOUR PRIVATE SPACE</span><h1 id="journalTitle">情緒日記</h1><p>把感受寫下來，不需要完美的句子。</p></div>
+      <div class="notice"><span>🔒</span><p>日記只儲存在目前瀏覽器的 localStorage。這不是加密保管服務，請避免輸入身分證字號、住址等高度敏感資訊；清除瀏覽器資料可能會讓紀錄消失。</p></div>
+      <div class="two-column">
+        <form class="panel" id="journalForm">
+          <div class="panel-title"><h2 id="journalFormTitle">寫下今天的心情</h2><span class="soft-tag">只屬於你</span></div>
+          <input type="hidden" id="journalId">
+          <label for="journalDate">日期</label><input type="date" id="journalDate" required>
+          <label>現在的情緒</label>
+          <div class="emotion-picker" id="journalEmotionPicker">
+            <button type="button" class="emotion-option selected" data-emotion="平靜">😌<span>平靜</span></button>
+            <button type="button" class="emotion-option" data-emotion="開心">😊<span>開心</span></button>
+            <button type="button" class="emotion-option" data-emotion="難過">🥺<span>難過</span></button>
+            <button type="button" class="emotion-option" data-emotion="焦慮">😟<span>焦慮</span></button>
+            <button type="button" class="emotion-option" data-emotion="生氣">😠<span>生氣</span></button>
+            <button type="button" class="emotion-option" data-emotion="疲憊">😴<span>疲憊</span></button>
+          </div>
+          <input type="hidden" id="journalEmotion" value="平靜">
+          <label for="journalIntensity">情緒強度：<strong id="intensityValue">3</strong> / 5</label>
+          <input type="range" min="1" max="5" value="3" id="journalIntensity">
+          <label for="journalEvent">今天發生了什麼事情？</label><textarea id="journalEvent" rows="2" placeholder="可以從一件小事開始……"></textarea>
+          <label for="journalThought">這件事帶給你什麼感受或想法？</label><textarea id="journalThought" rows="3" placeholder="試著寫下腦海中的想法。"></textarea>
+          <label for="journalSupport">現在的你最需要什麼？</label><textarea id="journalSupport" rows="2" placeholder="例如：休息、陪伴、安靜一下……"></textarea>
+          <div class="form-actions"><button class="btn btn-primary" type="submit">儲存日記</button><button class="btn btn-quiet" type="button" id="journalReset">清空</button></div>
+          <p class="form-feedback" id="journalFeedback" role="status"></p>
+        </form>
+        <div class="panel">
+          <div class="panel-title"><h2>過去的紀錄</h2><span class="count-label" id="journalCount">0 篇</span></div>
+          <input type="search" id="journalSearch" placeholder="搜尋日記內容或情緒…" aria-label="搜尋日記">
+          <div class="journal-list" id="journalList"><div class="empty-state">還沒有日記紀錄。<br>想寫的時候，再從這裡開始。</div></div>
+        </div>
+      </div>
+      <section class="panel review-panel">
+        <div class="panel-title"><div><span class="eyebrow">A GENTLE LOOK BACK</span><h2>心情回顧</h2></div><span class="soft-tag">不是診斷工具</span></div>
+        <p class="muted">以下僅整理你自行記錄的情緒，不代表心理健康評估或診斷。</p>
+        <div id="moodSummary" class="mood-summary"></div>
+        <div id="moodChart" class="mood-chart" aria-label="最近七筆心情紀錄圖表"></div>
+      </section>
+    </section>
+
+    <!-- DISCOVERY -->
+    <section class="page" id="discovery" aria-labelledby="discoveryTitle">
+      <div class="page-heading"><span class="eyebrow">GET TO KNOW YOURSELF</span><h1 id="discoveryTitle">情緒探索</h1><p>不用急著替感受找出原因，先看看它現在的模樣。</p></div>
+      <div class="panel discovery-panel">
+        <h2>如果要選一個最接近現在的感覺，你會選哪個？</h2>
+        <div class="discovery-grid" id="discoveryGrid">
+          <button data-feeling="開心">😊<span>開心</span></button><button data-feeling="難過">🥺<span>難過</span></button>
+          <button data-feeling="生氣">😠<span>生氣</span></button><button data-feeling="焦慮">😟<span>焦慮</span></button>
+          <button data-feeling="孤單">🌧️<span>孤單</span></button><button data-feeling="害怕">😨<span>害怕</span></button>
+          <button data-feeling="疲憊">😴<span>疲憊</span></button><button data-feeling="迷惘">🌫️<span>迷惘</span></button>
+          <button data-feeling="平靜">😌<span>平靜</span></button><button data-feeling="不確定">❔<span>不知道</span></button>
+        </div>
+        <div id="discoveryResult" class="discovery-result" aria-live="polite"><p>選擇一種感覺，看看有哪些問題可以陪你整理心情。</p></div>
+      </div>
+    </section>
+
+    <!-- LISTENING -->
+    <section class="page" id="listening" aria-labelledby="listeningTitle">
+      <div class="page-heading"><span class="eyebrow">A SPACE TO BE HEARD</span><h1 id="listeningTitle">AI 傾聽室</h1><p>你可以用自己的速度說，不需要一次說清楚所有事情。</p></div>
+      <div class="notice notice-warm"><span>ⓘ</span><p><strong>示範模式：</strong>目前沒有連接真正的 AI API。以下回覆由瀏覽器內建的示範文字產生，不是真人、心理師或醫療服務，也不會進行診斷。</p></div>
+      <div class="panel listening-panel">
+        <div class="mode-picker" id="chatModes">
+          <button class="mode-btn active" data-mode="listen">♡ 我只想有人聽</button>
+          <button class="mode-btn" data-mode="organize">☁ 我想整理想法</button>
+          <button class="mode-btn" data-mode="advice">✿ 我想找些建議</button>
+          <button class="mode-btn" data-mode="professional">⌂ 我想了解專業協助</button>
+        </div>
+        <div class="chat-window" id="chatWindow" aria-live="polite" aria-label="示範對話內容">
+          <div class="chat-message bot"><span class="avatar">小屋</span><div class="bubble">嗨，歡迎來到傾聽室。你可以從今天的一件小事開始說起，也可以先不說話。此處是互動示範，請不要輸入可識別身分的個人資料。</div></div>
+        </div>
+        <form id="chatForm" class="chat-form">
+          <label class="sr-only" for="chatInput">輸入想說的話</label><textarea id="chatInput" rows="2" placeholder="想說些什麼呢？" required></textarea>
+          <button class="btn btn-primary" type="submit">送出 ↑</button>
+        </form>
+        <div class="chat-bottom"><button class="text-button" id="clearChat" type="button">清除這次對話</button><span>示範內容不會送到伺服器。</span></div>
+      </div>
+      <div class="gentle-reminder"><strong>有些事情，不必只靠自己承擔。</strong><p>如果困擾持續影響生活，或你希望得到更深入的支持，可以了解專業諮商服務。</p><a href="#counseling" class="text-link">認識心理諮商 →</a></div>
+    </section>
+
+    <!-- SELF CARE -->
+    <section class="page" id="selfcare" aria-labelledby="selfcareTitle">
+      <div class="page-heading"><span class="eyebrow">TAKE A GENTLE PAUSE</span><h1 id="selfcareTitle">心靈補給站</h1><p>選一件現在做得到的小事，就已經很好了。</p></div>
+      <div class="selfcare-grid">
+        <div class="panel breathing-card">
+          <span class="eyebrow">01 · BREATHING</span><h2>呼吸練習</h2><p class="muted">跟著圓圈的節奏，輕鬆地吸氣、吐氣。若感到不舒服，隨時停止並恢復自然呼吸。</p>
+          <div class="breathing-stage"><div class="breath-circle" id="breathCircle"><span id="breathText">準備好了嗎？</span></div></div>
+          <p class="breath-counter" id="breathCounter">跟隨自己的舒適節奏即可</p>
+          <div class="center-actions"><button class="btn btn-primary" id="breathStart">開始練習</button><button class="btn btn-quiet" id="breathStop" disabled>結束</button></div>
+        </div>
+        <div class="panel">
+          <span class="eyebrow">02 · MINDFUL MOMENT</span><h2>回到當下</h2><p>試著留意周遭，不需要改變任何事情。</p>
+          <ol class="mindful-list"><li>看看身邊三樣你能看見的東西。</li><li>留意兩種你聽得到的聲音。</li><li>感受一個身體接觸到物品的地方。</li><li>輕輕問問自己：我現在需要什麼？</li></ol>
+          <p class="soft-note">如果閉上眼睛或專注身體讓你不舒服，可以跳過，改為看看周遭熟悉的物品。</p>
+        </div>
+        <div class="panel">
+          <span class="eyebrow">03 · GRATITUDE</span><h2>今天值得感謝的小事</h2><p class="muted">不一定是大事，一個小小的瞬間也可以。</p>
+          <textarea id="gratitudeInput" rows="3" placeholder="今天有什麼讓你感到一點點溫暖？"></textarea>
+          <button class="btn btn-secondary" id="saveGratitude">儲存這份記錄</button><p class="form-feedback" id="gratitudeFeedback" role="status"></p>
+          <div id="gratitudeList" class="mini-list"></div>
+        </div>
+        <div class="panel">
+          <span class="eyebrow">04 · LETTER TO FUTURE ME</span><h2>給未來自己的信</h2><p class="muted">留一段話給未來的自己，到了設定日期再回來閱讀。</p>
+          <label for="letterDate">希望哪一天再讀這封信？</label><input type="date" id="letterDate">
+          <label for="letterText">想對未來的自己說……</label><textarea id="letterText" rows="4" placeholder="親愛的未來的我……"></textarea>
+          <button class="btn btn-secondary" id="saveLetter">保存這封信</button><p class="form-feedback" id="letterFeedback" role="status"></p>
+          <div id="letterList" class="mini-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COUNSELING -->
+    <section class="page" id="counseling" aria-labelledby="counselingTitle">
+      <div class="page-heading"><span class="eyebrow">PROFESSIONAL SUPPORT</span><h1 id="counselingTitle">專業諮商</h1><p>尋求心理諮商不是軟弱，而是為自己多找一份支持。</p></div>
+      <div class="notice"><span>ⓘ</span><p>目前沒有合作心理師或即時預約系統。本頁不提供真實心理師名單及預約服務；請透過政府或合格醫療、心理機構的正式管道查證。</p></div>
+      <div class="counseling-hero"><div><span class="eyebrow">IT'S OKAY TO ASK FOR HELP</span><h2>你不必等到<br>撐不住了才求助。</h2><p>心理諮商提供一個有界線、受專業倫理規範的談話空間，陪伴你理解困擾、整理想法，尋找適合自己的方向。</p></div><div class="counseling-flower">✿</div></div>
+      <div class="info-grid">
+        <article class="panel"><h3>什麼時候可以諮商？</h3><p>當情緒、人際、家庭、學業或工作困擾持續影響生活，或只是想更認識自己，都可以考慮尋求協助。</p></article>
+        <article class="panel"><h3>第一次會談會做什麼？</h3><p>通常會先了解你的需求、目前困擾及期待，也會說明保密原則、例外情況、費用與會談方式。你可以提出問題。</p></article>
+        <article class="panel"><h3>諮商一定要談很私密的事嗎？</h3><p>不需要一次說出所有事情。你可以依自己的步調分享，也可以告訴心理師哪些內容暫時不想談。</p></article>
+      </div>
+      <div class="panel">
+        <div class="panel-title"><h2>認識合格心理師</h2><span class="soft-tag">查找正式管道</span></div>
+        <p>選擇服務時，可以確認心理師的執業資格、服務機構、專長、費用、地點及是否適合自己的需求。以下為外部查找方向，不代表本站已驗證或合作。</p>
+        <a class="resource-link" href="https://www.gov.tw/News_Content_26_826198" target="_blank" rel="noopener">衛福部／政府心理諮商資源整理 ↗</a>
+      </div>
+      <details class="faq panel"><summary>心理諮商和 AI 聊天有什麼不同？</summary><p>心理師受過專業訓練並受相關法規與倫理規範；AI 工具不能取代專業評估、治療或緊急協助。</p></details>
+      <details class="faq panel"><summary>未成年人可以尋求諮商嗎？</summary><p>可以先向可信任的成年人、學校輔導室或合格服務機構詢問。實際同意程序及保密界線，會依年齡、服務類型及所在地法規而不同。</p></details>
+      <details class="faq panel"><summary>如果不知道怎麼開口呢？</summary><p>可以先說：「我最近有些事情困擾，還不知道怎麼整理。」不需要準備完美的說法。</p></details>
+    </section>
+
+    <!-- RESOURCES -->
+    <section class="page" id="resources" aria-labelledby="resourcesTitle">
+      <div class="page-heading"><span class="eyebrow">KNOWLEDGE & SUPPORT</span><h1 id="resourcesTitle">心理資源中心</h1><p>多了解一點心理健康，也多認識一些可以求助的地方。</p></div>
+      <div class="resource-tools"><input type="search" id="resourceSearch" placeholder="搜尋文章主題……" aria-label="搜尋心理資源"><div class="filter-chips" id="resourceFilters"><button class="filter-chip active" data-category="全部">全部</button><button class="filter-chip" data-category="心理健康">心理健康</button><button class="filter-chip" data-category="情緒管理">情緒管理</button><button class="filter-chip" data-category="人際關係">人際關係</button><button class="filter-chip" data-category="家庭與親子">家庭與親子</button><button class="filter-chip" data-category="學業與職場">學業與職場</button></div></div>
+      <div class="resource-grid" id="resourceGrid">
+        <article class="resource-card" data-category="心理健康"><span>心理健康</span><h3>心理健康不只是沒有生病</h3><p>心理健康也包含理解感受、面對生活壓力，以及在需要時找到支持。</p><a href="https://www.gov.tw/News_Content_26_826198" target="_blank" rel="noopener">延伸閱讀 ↗</a></article>
+        <article class="resource-card" data-category="情緒管理"><span>情緒管理</span><h3>先辨認情緒，再決定怎麼做</h3><p>替感受取個名字，有時能幫助我們更清楚地理解當下的需要。</p><a href="#discovery">使用情緒探索 →</a></article>
+        <article class="resource-card" data-category="人際關係"><span>人際關係</span><h3>練習表達自己的界線</h3><p>可以尊重別人，也可以說明自己的感受與能接受的範圍。</p><a href="#journal">寫下自己的想法 →</a></article>
+        <article class="resource-card" data-category="家庭與親子"><span>家庭與親子</span><h3>每個家庭都可能有不同的難題</h3><p>當溝通變得困難時，尋找可信任的第三方或專業資源也是一種選擇。</p><a href="https://www.gov.tw/News_Content_26_826198" target="_blank" rel="noopener">查看政府資源 ↗</a></article>
+        <article class="resource-card" data-category="學業與職場"><span>學業與職場</span><h3>壓力太多時，先拆成小步驟</h3><p>把任務分成可以開始的小部分，也記得安排休息與求助。</p><a href="#selfcare">前往心靈補給站 →</a></article>
+        <article class="resource-card" data-category="心理健康"><span>心理健康</span><h3>什麼是心理諮商？</h3><p>了解諮商的流程、保密原則與如何尋找合格專業人員。</p><a href="#counseling">認識專業諮商 →</a></article>
+      </div>
+      <section class="crisis-panel">
+        <span class="eyebrow">WHEN YOU NEED HELP NOW</span><h2>如果你或身邊的人正處於立即危險</h2>
+        <p>請先以當下安全為優先。盡可能前往有人可以陪伴的安全地方，聯絡可信任的人；若有立即危險或需要緊急救援，請聯絡當地緊急服務或前往急診。不要只依靠網站或 AI。</p>
+        <div class="hotline-grid">
+          <div><small>衛福部安心專線（24 小時）</small><a href="tel:1925">1925</a></div>
+          <div><small>生命線（24 小時）</small><a href="tel:1995">1995</a></div>
+          <div><small>張老師（依公告時段）</small><a href="tel:1980">1980</a></div>
+          <div><small>緊急救護／消防</small><a href="tel:119">119</a></div>
+          <div><small>警察緊急報案</small><a href="tel:110">110</a></div>
+        </div>
+        <p class="source-note">台灣資訊；服務時間與適用情況可能調整，使用前請查看官方公告。來源：衛生福利部、內政部消防署及警政署。</p>
+        <div class="source-links"><a href="https://dep.mohw.gov.tw/domhaoh/fp-327-8715-107.html" target="_blank" rel="noopener">衛福部全國求助專線 ↗</a><a href="https://www.nfa.gov.tw/cht/?code=list&ids=66" target="_blank" rel="noopener">消防署 119／112 說明 ↗</a><a href="https://www.npa.gov.tw/" target="_blank" rel="noopener">警政署 ↗</a></div>
+      </section>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-brand"><span class="brand-mark">⌂</span><div><strong>心晴小屋</strong><small>A Little Space for Your Heart</small></div></div>
+    <p>讓每一份情緒，都有被理解的空間。</p>
+    <div class="footer-links"><a href="#resources">心理資源</a><a href="#counseling">專業諮商</a><button id="privacyOpen" class="text-button">隱私與使用說明</button></div>
+    <small class="copyright">© 2026 心晴小屋｜前端互動原型，非醫療或心理治療服務。</small>
+  </footer>
+
+  <dialog id="privacyDialog" class="privacy-dialog">
+    <button class="dialog-close" id="privacyClose" aria-label="關閉">×</button><span class="eyebrow">PRIVACY NOTE</span><h2>隱私與使用說明</h2>
+    <p>本網站原型將部分資料保存在目前瀏覽器的 localStorage。資料不會自動同步到其他裝置，但同一裝置的其他使用者在可存取此瀏覽器的情況下，可能看到資料。</p>
+    <p>請避免輸入姓名、地址、電話、身分證字號、帳號密碼或其他可識別個人的敏感資訊。清除瀏覽器資料、使用無痕模式或更換瀏覽器可能導致紀錄遺失。</p>
+    <p>本網站的 AI 傾聽室為預設文字示範，不會連接 AI 服務。網站內容不能取代心理師、醫療人員或緊急服務。</p>
+    <div class="form-actions"><button class="btn btn-primary" id="privacyOkay">我了解了</button><button class="btn btn-quiet danger-text" id="deleteAllData">刪除本機所有紀錄</button></div>
+  </dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
